@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body {
+    font-family: "Lato", sans-serif;
+  }
+  body {
+    background: linear-gradient(to right, #87CEEB, #00BFFF, #1E90FF);
+  }
+
+  .sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #87CEFA;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+  }
+
+  .sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+  }
+
+  .sidenav a:hover {
+    color: #f1f1f1;
+  }
+
+  .sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+  }
+
+  @media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+  }
+  </style>
+  </head>
+  <body>
+
+  <div id="mySidenav" class="sidenav">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Qualifications</a>
+    <a href="#">Contact</a>
+  </div>
+
+  
+  <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; open</span>
+  <h2>Welcome!</h2>
+  <p>Welcome to my portfolio! I'm Curt Kevin, an aspiring programmer passionate about building creative and functional digital solutions. Take a look around to explore my projects, skills, and the journey I'm taking in the world of coding.</p>
+  <br>  
+  <h2>About Me</h2>
+  <p>Hi! I'm Curt Kevin, an aspiring programmer with a deep passion for technology and problem-solving. As I dive deeper into the world of coding, I'm continuously motivated by the endless possibilities that programming offers to innovate, create, and transform ideas into reality. Whether it's building interactive websites, developing efficient software solutions, or exploring new technologies, I’m driven by the challenge and excitement of coding.
+  </p>
+  <h2> My Qualifications</h2>
+    <li>Hardware Skills</ol></li>
+    <li>Trustworthy</ol></li>
+    <li>Good at Talking</ol></li>
+  
+  <h2>Contact</h2>
+  <p> Gmail:<a href="gmail.com">Sungjinwoo095@gmail.com</a></p>
+  <p> Number:<a href="">09388456329</a></p>
+
+  <script>
+  function openNav() {
+    document.getElementById("mySidenav").style.width = "250px";
+  }
+
+  function closeNav() {
+    document.getElementById("mySidenav").style.width = "0";
+  }
+</script>
+   
+</body>
+</html> 
