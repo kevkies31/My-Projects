@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Payroll System</title>
+</head>
+<body>
+   <center><h1>Payroll Application</h1></center> 
+    
+   <div class="container"
+   <label><strong>Employee Name:</strong></label><br>
+   <input type="text" id="employeeName" placeholder="Employee Name"><br><br>
+    <label><strong>Hours Worked:</strong></label><br>
+   <input type="number" id="hours"  placeholder="Enter # of hours"><br><br>
+    <label><strong>Pay Rate per hour:</strong></label><br>   
+   <input type="number" id="rate" placeholder="Enter the pay rate per hour"><br><br>
+
+   <button onclick="compute()">Compute</button>
+    </div>
+   <hr>
+
+   <div id="output"></div>
+
+   <script>
+    function compute() {
+        const name = document.getElementById('employeeName').value;
+        const hours = parseFloat(document.getElementById('hours').value);
+        const rate = parseFloat(document.getElementById('rate').value);
+
+        if (!name || isNaN(hours) || isNaN(rate)) {
+            alert('Please fill in all fields with valid values.');
+            return;
+        }
+
+        const grossPay = hours * rate;
+        const tax = grossPay * 0.10;
+        const pagibig = grossPay * 0.02;
+        const sss = grossPay * 0.04;
+        const philhealth = grossPay * 0.03;
+        const totalDeductions = tax + pagibig + sss + philhealth;
+        const netIncome = grossPay - totalDeductions;
+
+        document.getElementById("output").innerHTML = `
+        <p><b>Employee name:</b> ${name}</p>
+        <p><b>Number of hours:</b> ${hours} hours</p>
+        <p><b>Rate per hour:</b> ₱${rate}</p>
+        <hr>
+        <p><b>******Deductions******</b></p>
+        <p>Tax (10%): ₱${tax.toFixed(2)}</p>
+        <p>Pag-IBIG: ₱${pagibig.toFixed(2)}</p>
+        <p>SSS (4%): ₱${sss.toFixed(2)}</p>
+        <p>PhilHealth (3%): ₱${philhealth.toFixed(2)}</p>
+        <hr>
+        <p><b>Gross Pay ₱${grossPay.toFixed(2)}</b></p>
+        <p><b>Net income: ₱${netIncome.toFixed(2)}</b></p>
+      `;
+
+    }
+
+
+   </script>
+
+</body>
+</html>
